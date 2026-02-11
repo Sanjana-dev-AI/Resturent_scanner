@@ -30,14 +30,17 @@ A cutting-edge, real-time restaurant ordering system that leverages QR code tech
 
 <div align="center">
 
-<img src="screenshots/dashboard.png" width="400" alt="Dashboard View">
-<p><strong>Customer Dashboard - Browse Menu & Place Orders</strong></p>
 
-<img src="screenshots/owner_dashboard.png" width="400" alt="Owner Dashboard">
-<p><strong>Owner Dashboard - Manage Orders in Real-Time</strong></p>
 
+<hr><hr>
 <img src="screenshots/qr_display.png" width="400" alt="QR Code Display">
 <p><strong>QR Code Display - Contactless Access</strong></p>
+<hr><hr>
+<img src="screenshots/owner_dashboard.png" width="400" alt="Owner Dashboard">
+<p><strong>Owner Dashboard - Manage Orders in Real-Time</strong></p>
+<hr><hr>
+<img src="screenshots/dashboard.png" width="400" alt="Dashboard View">
+<p><strong>Customer Dashboard - Browse Menu & Place Orders</strong></p>
 
 </div>
 
